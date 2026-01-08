@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #fd3309;
+  --accent: #ff5a1a;
+  --secondary: #ff9634;
+}
+
+@theme {
+  --color-primary: var(--primary);
+  --color-accent: var(--accent);
+  --color-secondary: var(--secondary);
+}
